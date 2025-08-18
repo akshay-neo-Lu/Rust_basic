@@ -15,5 +15,11 @@ fn main() {
     }
     println!("the value of x is :{x}");
 
+    //shadowing enables you to change the data type
+    let spaces="  ";
+    let spaces=spaces.len();
+
+    println!("number of spaces:{spaces}");
+
 
 }
